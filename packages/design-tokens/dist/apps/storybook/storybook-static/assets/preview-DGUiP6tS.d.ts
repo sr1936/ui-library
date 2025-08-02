@@ -1,0 +1,12 @@
+declare const r: any;
+declare const s: any;
+declare const O: any;
+declare var d: string;
+declare var i: string;
+declare var g: string;
+declare var E: string;
+declare var l: any;
+declare function H(e?: string, t?: string): string;
+declare var h: any;
+declare function T(e: any): void;
+declare function n(): void;

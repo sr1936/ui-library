@@ -1,0 +1,5 @@
+
+> storybook@1.0.0 test C:\Users\rsami\ui-library\apps\storybook
+> echo "Storybook tests run via Chromatic" && exit 0
+
+"Storybook tests run via Chromatic" 
